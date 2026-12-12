@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> 本仓库已整合迁移至统一技能仓库 **[LeoAndJellyfish/agent-skills](https://github.com/LeoAndJellyfish/agent-skills)**：
+> - [`skills/collaborative-development`](https://github.com/LeoAndJellyfish/agent-skills/tree/main/skills/collaborative-development)
+> - [`skills/collaborative-research`](https://github.com/LeoAndJellyfish/agent-skills/tree/main/skills/collaborative-research)
+>
+> 后续更新与统一安装请前往新仓库，本仓库已归档为只读。
+
 # 合作式开发与研究技能
 
 两项可独立安装的技能，适用于支持 Agent Skills 规范的 AI 工具。用户确认关键路线与取舍，代理按任务依赖推进，记录进展、验收证据和阶段交接。[Agent Skills 规范](https://agentskills.io/specification)
